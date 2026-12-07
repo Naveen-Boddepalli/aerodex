@@ -19,3 +19,6 @@ scratch_playwright.py
 ~$*
 .vercel
 .env*
+
+# Claude Code local config
+.claude/
